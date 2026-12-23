@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hey all, I'm Bakzab360
 
-<!--
-**Bakzab360/Bakzab360** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI engineer who enjoys pixel art
 
-Here are some ideas to get you started:
+> Probably debugging something. Software developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 📍 Based in Lagos, Nigeria
+- 💬 Ask me about side projects
+- 🔭 Currently building a tool that scratches my own itch
+- Never far from street photography
+- Usually outside when the weather cooperates
+- C & Linux
+- Python, Go & Rust
+- Elixir
+- Julia
+- TypeScript & React
+- C
+- Ruby
+- ⚡ I prefer tabs, but I will not fight you about it.
+
+_Feel free to reach out if something here resonates._
